@@ -6,4 +6,5 @@ Peta linija u info.txt
 
 Sedma linija teksta u info.txt
 Osma linija teksta u info.txt
-9. Linija > by Romeo
+Deveta linija teksta u info.txt
+10. Linija > by Romeo
