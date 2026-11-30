@@ -3,3 +3,5 @@ Prva linija teksta u info.txt
 
 
 Peta linija u info.txt
+
+Sedma linija teksta u info.txt
